@@ -306,6 +306,8 @@ function renderChrome(active = "") {
             <a href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener" class="hover:text-[#D4AF37]">WhatsApp: +92 314 8253657</a>
             <span>hello@tajleathers.pk</span>
             <span>Karachi, Pakistan</span>
+            <a href="https://www.instagram.com/taj_leather2026/" target="_blank" rel="noopener" class="hover:text-[#D4AF37]">Instagram: @taj_leather2026</a>
+            <a href="https://www.facebook.com/1396856553514699" target="_blank" rel="noopener" class="hover:text-[#D4AF37]">Facebook: Taj leathers</a>
           </div>
         </div>
       </div>
@@ -377,7 +379,7 @@ function openWhatsAppOrder(id, color, size, qty) {
           </div>
           <div>
             <label class="text-xs font-semibold text-[#262626] uppercase tracking-wider">City / Area *</label>
-            <input id="wa-f-city" type="text" placeholder="e.g. DHA Phase 5, Lahore" class="mt-1 w-full border border-black/15 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-[#25D366]">
+            <input id="wa-f-city" type="text" placeholder="e.g. Gulshan-e-Iqbal, Karachi" class="mt-1 w-full border border-black/15 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-[#25D366]">
           </div>
           <div>
             <label class="text-xs font-semibold text-[#262626] uppercase tracking-wider">Full address *</label>
