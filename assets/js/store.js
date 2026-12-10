@@ -3,7 +3,7 @@ const BRAND = "TAJ LEATHERS";
 const WA_NUMBER = "923148253657"; // Moiz's real WhatsApp number (2026-10-19)
 const RELAY_URL = ""; // e.g. "https://taj-order-relay.onrender.com" — leave "" to disable auto-forward
 const ORDER_API_URL = ""; // disabled 2026-10-19: VPS tunnel dead; WhatsApp is the order channel. Re-enable with a stable API URL when the backend is live.
-const SHIP_FLAT = 250;
+const SHIP_FLAT = 0; // free shipping on all orders
 
 /* ---------- promos ---------- */
 const PROMOS = {
@@ -229,7 +229,7 @@ function renderChrome(active = "") {
 
   document.getElementById("site-header").innerHTML = `
     <div class="bg-[#D4AF37] text-black text-center text-xs sm:text-sm font-semibold py-2 px-4">
-      Free delivery on orders over ${fmt(FREE_SHIP_THRESHOLD)} &nbsp;·&nbsp; Use <span class="underline underline-offset-2 font-bold">WELCOME10</span> for 10% off
+      Free delivery on all orders &nbsp;·&nbsp; Use <span class="underline underline-offset-2 font-bold">WELCOME10</span> for 10% off
     </div>
     <nav class="bg-[#ffffff]/95 backdrop-blur border-b border-black/10 sticky top-0 z-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
@@ -305,7 +305,7 @@ function renderChrome(active = "") {
           <div class="flex flex-col gap-2 text-sm text-[#525252]">
             <a href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener" class="hover:text-[#D4AF37]">WhatsApp: +92 314 8253657</a>
             <span>hello@tajleathers.pk</span>
-            <span>Lahore, Pakistan</span>
+            <span>Karachi, Pakistan</span>
           </div>
         </div>
       </div>
